@@ -40,7 +40,7 @@
     "@eslint/eslintrc": "^3.0.2",
     "@eslint/js": "^10.0.1",
     "@ianvs/prettier-plugin-sort-imports": "^4.7.1",
-    "@octokit/graphql-schema": "^15.1.2",
+    "@octokit/graphql-schema": "^16.0.0",
     "@octokit/webhooks-types": "^7.6.1",
     "@types/glob": "^9.0.0",
     "@types/node": "^26.0.0",
